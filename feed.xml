@@ -93,7 +93,7 @@
       <link>https://olivefinance.org/blog/clv-to-olv-migration/</link>
       <guid isPermaLink="true">https://olivefinance.org/blog/clv-to-olv-migration/</guid>
       <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Olive bridges CLV into OCLV at 1:1. Here is how the bridge works, the network-specific addresses, and how the approved OCLV to OLV swap works.</description>
+      <description>Olive bridges CLV into OCLV at 1:1. CLV is accepted on Ethereum and BNB Smart Chain. Here is how the bridge and the approved OCLV to OLV swap work.</description>
     </item>
     <item>
       <title>CLV bridge status: OCLV and the OLV swap explained</title>

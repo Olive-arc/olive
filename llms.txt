@@ -44,4 +44,4 @@ Current model: CLV → OCLV and LUX → OLUX are 1:1 asset bridges. OCLV and OLU
 ## Notes
 - Olive is in development. Nothing on this site is financial advice or a promise of returns.
 - Integration-specific assembly, custody and representation terms live in the integration case study.
-- The bridge address, swap terms and limits are shown inside the app after sign-in.
+- CLV is accepted on Ethereum and BNB Smart Chain. Swap terms and limits are shown inside the app after sign-in.

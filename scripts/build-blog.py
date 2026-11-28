@@ -359,7 +359,7 @@ def write_llms(articles: list[lib.Article]) -> None:
         "## Notes",
         "- Olive is in development. Nothing on this site is financial advice or a promise of returns.",
         "- Integration-specific assembly, custody and representation terms live in the integration case study.",
-        "- The bridge address, swap terms and limits are shown inside the app after sign-in.",
+        "- CLV is accepted on Ethereum and BNB Smart Chain. Swap terms and limits are shown inside the app after sign-in.",
         "",
     ]
     (lib.ROOT / "llms.txt").write_text("\n".join(lines), encoding="utf-8")

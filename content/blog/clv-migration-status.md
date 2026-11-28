@@ -36,7 +36,7 @@ OLV is Olive's native platform token. It is the output of the OCLV → OLV swap,
 
 ## What to verify
 
-- the asset and network in the app
+- the asset and accepted networks in the app
 - the current terms shown in the app
 - the official links page
 - the scam warning
@@ -46,7 +46,7 @@ OLV is Olive's native platform token. It is the output of the OCLV → OLV swap,
 - a rate from a screenshot or post
 - a link from a direct message
 - an old page that says the destination is OLV
-- any claim that LUX uses the CLV bridge or a CLV address
+- any claim that LUX uses the CLV bridge
 
 ## Related pages
 
@@ -66,8 +66,8 @@ Yes. LUX has been added and uses its own bridge path. Read the [LUX bridge and m
 
 ### What should I check before I send?
 
-Check the asset, the network, the bridge address, the current swap terms and the official links page. If anything differs from the app, stop.
+Check the asset, the current swap terms and the official links page. If anything differs from the app, stop.
 
 ### Where are the current terms?
 
-In the app. The app shows the bridge address and current swap terms before confirmation.
+In the app. The app shows the current swap terms before confirmation.

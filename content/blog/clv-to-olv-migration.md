@@ -1,7 +1,7 @@
 ---
 slug: clv-to-olv-migration
 title: "CLV to OCLV bridge and OLV swap: what holders need"
-description: "Olive bridges CLV into OCLV at 1:1. Here is how the bridge works, the network-specific addresses, and how the approved OCLV to OLV swap works."
+description: "Olive bridges CLV into OCLV at 1:1. CLV is accepted on Ethereum and BNB Smart Chain. Here is how the bridge and the approved OCLV to OLV swap work."
 cluster: migration
 type: guide
 target_query: "clv to oclv bridge"
@@ -81,9 +81,9 @@ Keep a separate record for each one, and check the network in the app before you
 
 OCLV is not listed on Trade. It can only be swapped to OLV through the approved OCLV → OLV swap. The swap is fixed at 1:1. Current swap terms are shown in the app before confirmation.
 
-## The bridge address
+## Accepted networks
 
-The app shows the network-specific CLV bridge address. Ethereum and BNB Smart Chain use different addresses; always check the network before sending.
+CLV is accepted on Ethereum and BNB Smart Chain.
 
 Terms can change. A rate you saw last week is not a promise about this week.
 
