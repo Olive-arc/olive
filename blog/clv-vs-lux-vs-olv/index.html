@@ -63,7 +63,7 @@
       },
       "image": "https://olivefinance.org/assets/img/og.png",
       "articleSection": "clover",
-      "wordCount": 559,
+      "wordCount": 566,
       "inLanguage": "en"
     },
     {
@@ -264,21 +264,21 @@
       <header class="blog-head">
         <p class="mono blog-kicker">clover / comparison</p>
         <h1>CLV vs LUX vs OLV vs OCLV: the four terms explained</h1>
-        <p class="blog-meta mono">Published 2026-11-19 &middot; Updated 2026-11-24 &middot; 559 words</p>
+        <p class="blog-meta mono">Published 2026-11-19 &middot; Updated 2026-11-24 &middot; 566 words</p>
       </header>
       <div class="blog-answer"><p>CLV is the original Clover token on Ethereum and BNB Smart Chain. LUX is the Lucent Network token on Solana. OLV is Olive's native platform token. OCLV is Olive's representation of CLV. They are different tokens with different roles.</p></div>
       <div class="prose">
 <p>The same project has used several token names, and Olive's framework adds two more roles. The shortest way to avoid a costly mistake is to separate the asset from the representation and from the platform token.</p>
 <p>This comparison sets CLV, LUX, OLV and OCLV side by side. The CLV vs LUX vs OLV vs OCLV distinction matters because each name has a different role.</p>
 <h2>At a glance</h2>
-<div class="table-wrap"><table><thead><tr><th>Token</th><th>Role</th><th>Network</th><th>Current path</th></tr></thead><tbody><tr><td>CLV</td><td>Original Clover token and Olive's first adopted asset</td><td>Ethereum, BNB Smart Chain</td><td>Adopt into Olive as OCLV</td></tr><tr><td>LUX</td><td>Lucent Network token</td><td>Solana</td><td>Bridge to OLUX at 1:1, then swap to OLV</td></tr><tr><td>OLV</td><td>Olive's native platform token</td><td>Olive platform</td><td>Separate from adopted assets</td></tr><tr><td>OCLV</td><td>Olive's representation of CLV</td><td>Olive ecosystem</td><td>Created through the approved CLV adoption process</td></tr></tbody></table></div>
+<div class="table-wrap"><table><thead><tr><th>Token</th><th>Role</th><th>Network</th><th>Current path</th></tr></thead><tbody><tr><td>CLV</td><td>Original Clover token and Olive's first adopted asset</td><td>Ethereum, BNB Smart Chain</td><td>Adopt into Olive as OCLV</td></tr><tr><td>LUX</td><td>Lucent Network token</td><td>Solana</td><td>Bridge to OLUX at 5:1, then migrate to OLV at 5:1 before fees</td></tr><tr><td>OLV</td><td>Olive's native platform token</td><td>Olive platform</td><td>Separate from adopted assets</td></tr><tr><td>OCLV</td><td>Olive's representation of CLV</td><td>Olive ecosystem</td><td>Created through the approved CLV adoption process</td></tr></tbody></table></div>
 <h2>CLV, the adopted asset</h2>
 <p>CLV is the original Clover token. It lives on Ethereum as an ERC20 and on BNB Smart Chain as a BEP20.</p>
 <p>Under Olive's framework, CLV is the first adopted underlying asset. Olive controls the underlying CLV through its designated custody arrangement.</p>
 <p>If you hold CLV, the <a href="/blog/clv-to-olv-migration/">CLV to OCLV guide</a> is the place to start.</p>
 <h2>LUX, the Lucent token</h2>
 <p>CLV 2.0 was announced in January 2025. It moved the project's direction to Lucent Network and introduced LUX, a Solana SPL token.</p>
-<p>LUX has been added to Olive. Olive bridges LUX to OLUX at 1:1, then offers the OLUX to OLV swap at the rate shown in the app.</p>
+<p>LUX has been added to Olive. Olive bridges LUX to OLUX at 5:1, then offers the OLUX to OLV migration at 5 OLUX = 1 OLV before any applicable fee.</p>
 <h2>OLV, the native platform token</h2>
 <p>OLV is Olive's native platform token.</p>
 <p>OLV is not the representation of CLV. It is not a wrapped or renamed CLV. Its supply, utility, staking, governance and allocation are governed by a separate OLV specification.</p>
@@ -310,7 +310,7 @@
         <h2>Keep reading</h2>
         <ul class="blog-related-list">
           <li><a href="/blog/what-is-the-clv-token/">What is the CLV token? Clover&#x27;s token, explained</a></li>
-          <li><a href="/blog/clv-to-olv-migration/">CLV to OCLV bridge and OLV swap: what holders need</a></li>
+          <li><a href="/blog/clv-to-olv-migration/">CLV to OCLV bridge and OLV migration: what holders need</a></li>
           <li><a href="/blog/lux-to-olv-migration/">LUX migration status: LUX is now supported by Olive</a></li>
         </ul>
       </section>
@@ -354,12 +354,15 @@
           <a href="/docs/architecture/">Architecture</a>
           <a href="/docs/adoption-faq/">Adoption FAQ</a>
           <a href="/olive-whitepaper.pdf">Whitepaper</a>
+          <a href="https://bscscan.com/token/0x61515B97EA142e6BDf4938407149516421527577" target="_blank" rel="noopener noreferrer">OLV contract</a>
+          <a href="https://bscscan.com/token/0x318d710408284418E3C1D7C600AF4baeBd1D3a85" target="_blank" rel="noopener noreferrer">OCLV contract</a>
+          <a href="https://bscscan.com/address/0xf7D8F2e5e38eD783927B4f3B5Eb668349E800650" target="_blank" rel="noopener noreferrer">Treasury Safe</a>
           <a href="/team/">Team</a>
         </div>
         <div class="footer__col">
           <h4>Product</h4>
           <a href="https://wallet.olivefinance.org/sign-in?next=/bridge">Bridge</a>
-          <a href="https://wallet.olivefinance.org/sign-in?next=/swap">Swap</a>
+          <a href="https://wallet.olivefinance.org/sign-in?next=/migrate">Migrate</a>
           <a href="/docs/roadmap/">Roadmap</a>
           <a href="/blog/">Blog</a>
           <a href="https://wallet.olivefinance.org/sign-in?next=/wallet">Launch app</a>

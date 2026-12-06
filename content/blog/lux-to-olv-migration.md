@@ -1,11 +1,11 @@
 ---
 slug: lux-to-olv-migration
 title: "LUX migration status: LUX is now supported by Olive"
-description: "LUX has been added to Olive. LUX bridges 1:1 to OLUX, and OLUX can be swapped to OLV at the rate shown in the app. Here is the current LUX migration status."
+description: "LUX bridges 5:1 to OLUX, and OLUX converts to OLV at 5 OLUX = 1 OLV before any applicable fee. Here is the current LUX migration status and path."
 cluster: migration
 type: task
 target_query: "lux migration status"
-answer: "LUX has been added to Olive. LUX bridges 1:1 to OLUX, and OLUX can be swapped to OLV at the rate shown in the app. This page covers the current LUX bridge and migration path and points holders to the app for live terms."
+answer: "LUX has been added to Olive. LUX bridges 5:1 to OLUX, and OLUX can be migrated to OLV at 5 OLUX = 1 OLV before any applicable fee. This page covers the current LUX bridge and migration path and points holders to the app for live terms."
 published: "2026-11-19"
 updated: "2026-11-24"
 internal_links: ["/blog/clv-to-olv-migration/", "/blog/clv-vs-lux-vs-olv/", "/blog/clv-migration-official-links/", "/blog/clv-migration-scams/"]
@@ -19,22 +19,22 @@ Status checked 24 November 2026.
 
 ## What changed
 
-Olive now supports LUX. The public path is LUX to OLUX at a 1:1 ratio, then OLUX to OLV at the rate shown in the app.
+Olive now supports LUX. The public path is LUX to OLUX at 5 LUX = 1 OLUX, then OLUX to OLV at 5 OLUX = 1 OLV before any applicable fee.
 
 LUX is a Solana SPL token. It is separate from CLV, and the LUX path is separate from CLV adoption.
 
-## The 1:1 LUX bridge
+## The 5:1 LUX bridge
 
-The bridge ratio is **1 LUX = 1 OLUX**. OLUX is Olive's representation of LUX. It is not OLV and it is not tradeable.
+The bridge ratio is **5 LUX = 1 OLUX**. OLUX is Olive's representation of LUX on Solana. It is not OLV and it is not tradeable on the Trade page.
 
-Once LUX is bridged, the OLUX can be swapped to OLV. The app shows the rate and current terms before you confirm.
+Once LUX is bridged, the OLUX can be migrated to OLV. The app shows the rate and current terms before you confirm.
 
 ## How to use the LUX path
 
 1. Open the Olive app and choose the LUX bridge.
 2. Follow the address and network shown in the app. Do not use an address from a message or an old page.
-3. Bridge LUX to OLUX at 1:1.
-4. Swap OLUX to OLV at the rate shown in the app.
+3. Bridge LUX to OLUX at 5:1.
+4. Migrate OLUX to OLV at the rate shown in the app.
 
 The app is the authority on current availability, limits and terms.
 
@@ -42,7 +42,7 @@ The app is the authority on current availability, limits and terms.
 
 OLUX is the representation created when LUX is bridged. It keeps the LUX path separate from OLV.
 
-OLUX is not CLV, OCLV or OLV. It is not a cross-chain token. The public path for OLUX is the swap to OLV described here.
+OLUX is not CLV, OCLV or OLV. It remains a Solana representation. The public path for OLUX is the OLV conversion handled in the Olive app.
 
 ## Who the LUX path is for
 
@@ -56,7 +56,7 @@ Do not send LUX to an address from a direct message, an old post, or a page that
 
 ## Current terms
 
-The app shows the current rate and terms that apply to your bridge and swap.
+The app shows the current rate and terms that apply to your bridge and migration.
 
 ## Frequently asked questions
 
@@ -66,11 +66,11 @@ Yes. LUX has been added to Olive and can be used through the LUX bridge and migr
 
 ### What is the LUX to OLUX ratio?
 
-1 LUX = 1 OLUX.
+5 LUX = 1 OLUX.
 
-### Can I swap OLUX to OLV?
+### Can I migrate OLUX to OLV?
 
-Yes. OLUX can be swapped to OLV at the rate shown in the app.
+Yes. OLUX converts to OLV at 5 OLUX = 1 OLV before any applicable fee; current migration terms are shown in the app.
 
 ### Is LUX the same as CLV?
 

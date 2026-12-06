@@ -116,7 +116,7 @@ The published window ends 17 July 2027. Check the Lucent GitBook and the Coinbas
 
 ### Does Olive accept LUX?
 
-Yes. LUX has been added to Olive. The [LUX bridge and migration page](/blog/lux-to-olv-migration/) covers the 1:1 bridge to OLUX and the swap to OLV.
+Yes. LUX has been added to Olive. The [LUX bridge and migration page](/blog/lux-to-olv-migration/) covers the 5:1 bridge to OLUX and the migration to OLV.
 
 ### What if I never swapped CLV to LUX?
 

@@ -58,7 +58,7 @@
       <link>https://olivefinance.org/blog/lux-to-olv-migration/</link>
       <guid isPermaLink="true">https://olivefinance.org/blog/lux-to-olv-migration/</guid>
       <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <description>LUX has been added to Olive. LUX bridges 1:1 to OLUX, and OLUX can be swapped to OLV at the rate shown in the app. Here is the current LUX migration status.</description>
+      <description>LUX bridges 5:1 to OLUX, and OLUX converts to OLV at 5 OLUX = 1 OLV before any applicable fee. Here is the current LUX migration status and path.</description>
     </item>
     <item>
       <title>Lucent Network status: LUX, the swap and what now</title>
@@ -89,18 +89,18 @@
       <description>CLV, LUX, OLV and OCLV belong to different stages and roles. Compare the four names, what each one represents, and where CLV adoption leads.</description>
     </item>
     <item>
-      <title>CLV to OCLV bridge and OLV swap: what holders need</title>
+      <title>CLV to OCLV bridge and OLV migration: what holders need</title>
       <link>https://olivefinance.org/blog/clv-to-olv-migration/</link>
       <guid isPermaLink="true">https://olivefinance.org/blog/clv-to-olv-migration/</guid>
       <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Olive bridges CLV into OCLV at 1:1. CLV is accepted on Ethereum and BNB Smart Chain. Here is how the bridge and the approved OCLV to OLV swap work.</description>
+      <description>Olive bridges CLV to OCLV at 1:1 on Ethereum and BNB Smart Chain. OLV and OCLV are BEP-20 contracts on BSC; OCLV migrates to OLV at 5:1 before fees.</description>
     </item>
     <item>
-      <title>CLV bridge status: OCLV and the OLV swap explained</title>
+      <title>CLV bridge status: OCLV and the OLV migration explained</title>
       <link>https://olivefinance.org/blog/clv-migration-status/</link>
       <guid isPermaLink="true">https://olivefinance.org/blog/clv-migration-status/</guid>
       <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Olive bridges CLV into OCLV at 1:1, then offers an OCLV to OLV swap. Here is the current status and what holders should verify before acting.</description>
+      <description>Olive bridges CLV into OCLV at 1:1, then offers an OCLV to OLV migration. Here is the current status and what holders should verify before acting.</description>
     </item>
     <item>
       <title>CLV migration scams: official links and red flags</title>

@@ -161,10 +161,10 @@
   <div class="container docs-content" style="max-width:820px;padding:64px 0 120px">
     
 <section class="docs-section"><h2>OCLV is the representation of CLV</h2>
-<p>OCLV is created when CLV is bridged into Olive at 1:1. It is not OLV, and it is not a cross-chain token in the initial implementation.</p>
-<div class="docs-callout">OCLV is not listed on Trade. Its only approved conversion is the OCLV → OLV swap.</div></section>
+<p>OCLV is created when CLV is bridged into Olive at 1:1. Its BEP-20 contract address is published on BNB Smart Chain after verification. It is not OLV, and not a cross-chain token in the initial implementation.</p>
+<div class="docs-callout">OCLV is not listed on Trade. Its only approved conversion is the OCLV → OLV migration.</div></section>
 <section class="docs-section"><h2>Initial boundaries</h2>
-<ul class="docs-list"><li>CLV → OCLV is a 1:1 bridge.</li><li>OCLV is not cross-chain in the initial implementation.</li><li>OCLV is not tradeable on the Trade page.</li><li>OCLV can be swapped to OLV when the admin enables the swap route.</li><li>Current swap terms are shown in the app before confirmation.</li><li>Backing and redemption rules remain separate integration terms.</li></ul></section>
+<ul class="docs-list"><li>CLV → OCLV is a 1:1 bridge.</li><li>OCLV is not cross-chain in the initial implementation.</li><li>OCLV is not tradeable on the Trade page.</li><li>OCLV can be migrated to OLV at 5 OCLV = 1 OLV before any applicable fee when the admin enables the migration route.</li><li>Current migration terms are shown in the app before confirmation.</li><li>Backing and redemption rules remain separate integration terms.</li></ul></section>
 <section class="docs-section"><h2>Issuance and accounting</h2>
 <p>OCLV is credited after the CLV bridge is reviewed and approved. Records keep custody assets, representation liabilities and the native token separate.</p>
 <p>Do not assume OCLV is fully backed, guaranteed, risk-free, redeemable on demand or transferable across networks.</p></section>
@@ -202,12 +202,15 @@
           <a href="/docs/architecture/">Architecture</a>
           <a href="/docs/adoption-faq/">Adoption FAQ</a>
           <a href="/olive-whitepaper.pdf">Whitepaper</a>
+          <a href="https://bscscan.com/token/0x61515B97EA142e6BDf4938407149516421527577" target="_blank" rel="noopener noreferrer">OLV contract</a>
+          <a href="https://bscscan.com/token/0x318d710408284418E3C1D7C600AF4baeBd1D3a85" target="_blank" rel="noopener noreferrer">OCLV contract</a>
+          <a href="https://bscscan.com/address/0xf7D8F2e5e38eD783927B4f3B5Eb668349E800650" target="_blank" rel="noopener noreferrer">Treasury Safe</a>
           <a href="/team/">Team</a>
         </div>
         <div class="footer__col">
           <h4>Product</h4>
           <a href="https://wallet.olivefinance.org/sign-in?next=/bridge">Bridge</a>
-          <a href="https://wallet.olivefinance.org/sign-in?next=/swap">Swap</a>
+          <a href="https://wallet.olivefinance.org/sign-in?next=/migrate">Migrate</a>
           <a href="/docs/roadmap/">Roadmap</a>
           <a href="/blog/">Blog</a>
           <a href="https://wallet.olivefinance.org/sign-in?next=/wallet">Launch app</a>

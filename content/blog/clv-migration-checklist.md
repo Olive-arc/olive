@@ -21,7 +21,7 @@ A CLV migration checklist is easier to review when the steps are boring. This ch
 
 1. **Check the link.** Type the app address or follow it from the official links page. Do not use a link from a direct message or an ad.
 2. **Confirm the asset.** CLV is the initial framework asset.
-3. **Confirm the network.** Ethereum or BNB Smart Chain.
+3. **Confirm the network.** Ethereum or BNB Smart Chain. OLV and OCLV contracts are BEP-20 on BNB Smart Chain.
 4. **Read the terms in the app.** The current rate and steps are shown there.
 
 ## CLV migration checklist: during the process

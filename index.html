@@ -28,7 +28,7 @@
   <meta name="twitter:title" content="Olive">
   <meta name="twitter:description" content="Olive is building the framework for a more connected financial ecosystem — enabling digital assets to be adopted, secured, and brought into a unified environment, with cross-chain interoperability at its core.">
   <meta name="twitter:image" content="https://olivefinance.org/assets/img/og.png">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://olivefinance.org/#organization", "name": "Olive", "url": "https://olivefinance.org", "logo": "https://olivefinance.org/assets/img/brand/olive-lockup.svg", "description": "Olive is building the framework for a more connected financial ecosystem, enabling digital assets to be adopted, secured, and brought into a unified environment.", "sameAs": ["https://x.com/OliveHq_", "https://medium.com/@OLIVEFOUNDATION", "https://paragraph.com/@olivefinance", "https://github.com/Olive-arc"]}, {"@type": "WebSite", "@id": "https://olivefinance.org/#website", "url": "https://olivefinance.org", "name": "Olive", "publisher": {"@id": "https://olivefinance.org/#organization"}, "inLanguage": "en"}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://olivefinance.org/#organization", "name": "Olive", "url": "https://olivefinance.org", "logo": "https://olivefinance.org/assets/img/brand/olive-lockup.svg", "description": "Olive is the intelligent DeFi platform at olivefinance.org, combining connected DeFi, quantitative investments, agentic trading, and asset and portfolio management on one wallet foundation.", "sameAs": ["https://x.com/OliveHq_", "https://medium.com/@OLIVEFOUNDATION", "https://paragraph.com/@olivefinance", "https://github.com/Olive-arc"]}, {"@type": "WebSite", "@id": "https://olivefinance.org/#website", "url": "https://olivefinance.org", "name": "Olive", "publisher": {"@id": "https://olivefinance.org/#organization"}, "inLanguage": "en"}]}</script>
   <!-- /seo:auto -->
 </head>
 <body>
@@ -228,7 +228,7 @@
         <h2 class="display-m" id="migration-title">Bridge is open.</h2>
       </div>
       <div class="migration-callout__body">
-        <p class="body-l">CLV is accepted on Ethereum and BNB Smart Chain and bridges to OCLV at 1:1. OCLV can later be swapped to OLV.</p>
+        <p class="body-l">CLV is accepted on Ethereum and BNB Smart Chain and bridges to OCLV at 1:1. OLV and OCLV are BEP-20 contracts on BNB Smart Chain. OCLV converts to OLV at 5 OCLV = 1 OLV; current terms and fees are shown in the app.</p>
         <a class="btn btn--primary" href="https://wallet.olivefinance.org/sign-in?next=/bridge"><span>Open bridge</span><svg class="btn__arrow" width="16" height="16" aria-hidden="true"><use href="#arr"/></svg></a>
       </div>
     </div>
@@ -1039,7 +1039,7 @@
                     <div class="phone__actions">
                       <button class="phone__action phone__action--primary" type="button" data-sheet-open="send"><span class="mono">Send</span><span aria-hidden="true">→</span></button>
                       <button class="phone__action" type="button" data-sheet-open="receive"><span class="mono">Receive</span></button>
-                      <button class="phone__action" type="button" data-sheet-open="swap"><span class="mono">Swap</span></button>
+                      <button class="phone__action" type="button" data-sheet-open="swap"><span class="mono">Migrate</span></button>
                     </div>
                     <div class="phone__list-head"><span class="mono">Assets</span><span class="mono">—</span></div>
                     <div class="phone__assets">
@@ -1107,7 +1107,7 @@
                 </div>
                 <div class="phone__sheet" data-sheet="swap" role="dialog" aria-modal="true" aria-labelledby="sheet-swap-title" hidden>
                   <div class="phone__grabber" aria-hidden="true"></div>
-                  <div class="phone__sheet-head"><h3 class="mono" id="sheet-swap-title">Swap</h3><button class="phone__close" type="button" data-sheet-close aria-label="Close swap demo">×</button></div>
+                  <div class="phone__sheet-head"><h3 class="mono" id="sheet-swap-title">Migrate</h3><button class="phone__close" type="button" data-sheet-close aria-label="Close migration demo">×</button></div>
                   <div class="phone__sheet-body">
                     <div class="phone__field"><span class="mono">From</span><span class="phone__muted">Select asset</span></div>
                     <div class="phone__field"><span class="mono">To</span><span class="phone__muted">Select asset</span></div>
@@ -1262,12 +1262,15 @@
           <a href="/docs/architecture/">Architecture</a>
           <a href="/docs/adoption-faq/">Adoption FAQ</a>
           <a href="/olive-whitepaper.pdf">Whitepaper</a>
+          <a href="https://bscscan.com/token/0x61515B97EA142e6BDf4938407149516421527577" target="_blank" rel="noopener noreferrer">OLV contract</a>
+          <a href="https://bscscan.com/token/0x318d710408284418E3C1D7C600AF4baeBd1D3a85" target="_blank" rel="noopener noreferrer">OCLV contract</a>
+          <a href="https://bscscan.com/address/0xf7D8F2e5e38eD783927B4f3B5Eb668349E800650" target="_blank" rel="noopener noreferrer">Treasury Safe</a>
           <a href="/team/">Team</a>
         </div>
         <div class="footer__col">
           <h4>Product</h4>
           <a href="https://wallet.olivefinance.org/sign-in?next=/bridge">Bridge</a>
-          <a href="https://wallet.olivefinance.org/sign-in?next=/swap">Swap</a>
+          <a href="https://wallet.olivefinance.org/sign-in?next=/migrate">Migrate</a>
           <a href="/docs/roadmap/">Roadmap</a>
           <a href="/blog/">Blog</a>
           <a href="https://wallet.olivefinance.org/sign-in?next=/wallet">Launch app</a>

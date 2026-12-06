@@ -22,7 +22,7 @@ This comparison sets CLV, LUX, OLV and OCLV side by side. The CLV vs LUX vs OLV 
 | Token | Role | Network | Current path |
 | --- | --- | --- | --- |
 | CLV | Original Clover token and Olive's first adopted asset | Ethereum, BNB Smart Chain | Adopt into Olive as OCLV |
-| LUX | Lucent Network token | Solana | Bridge to OLUX at 1:1, then swap to OLV |
+| LUX | Lucent Network token | Solana | Bridge to OLUX at 5:1, then migrate to OLV at 5:1 before fees |
 | OLV | Olive's native platform token | Olive platform | Separate from adopted assets |
 | OCLV | Olive's representation of CLV | Olive ecosystem | Created through the approved CLV adoption process |
 
@@ -38,7 +38,7 @@ If you hold CLV, the [CLV to OCLV guide](/blog/clv-to-olv-migration/) is the pla
 
 CLV 2.0 was announced in January 2025. It moved the project's direction to Lucent Network and introduced LUX, a Solana SPL token.
 
-LUX has been added to Olive. Olive bridges LUX to OLUX at 1:1, then offers the OLUX to OLV swap at the rate shown in the app.
+LUX has been added to Olive. Olive bridges LUX to OLUX at 5:1, then offers the OLUX to OLV migration at 5 OLUX = 1 OLV before any applicable fee.
 
 ## OLV, the native platform token
 

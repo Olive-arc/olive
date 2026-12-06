@@ -51,7 +51,7 @@ LUX has been added to Olive. Use the [LUX bridge and migration page](/blog/lux-t
 
 ### Are all CLV holders eligible?
 
-The initial phase covers CLV on Ethereum and BNB Smart Chain, subject to the app terms.
+The initial phase covers CLV on Ethereum and BNB Smart Chain, subject to the app terms. OLV and OCLV contracts are BEP-20 on BNB Smart Chain.
 
 ### Is LUX eligible?
 

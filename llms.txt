@@ -8,7 +8,7 @@ Whitepaper: https://olivefinance.org/olive-whitepaper.pdf
 
 Olive is the successor to Clover Finance and Lucent Network, adopted by a new team. It is not affiliated with oliveapp.finance, Olive Capital, or Olive Foundation Nepal.
 
-Current model: CLV → OCLV and LUX → OLUX are 1:1 asset bridges. OCLV and OLUX are not tradeable and are not listed on Trade. OCLV → OLV and OLUX → OLV are fixed 1:1 swaps. OLV is tradeable only when Olive enables Trade. The app presents these paths as Bridge and Swap.
+Current model: CLV → OCLV is a 1:1 asset bridge; LUX → OLUX is 5:1. OLV and OCLV are BEP-20 contracts on BNB Smart Chain. OCLV and OLUX are not tradeable and are not listed on Trade. OCLV → OLV and OLUX → OLV are fixed 5:1 conversions before any applicable fee. OLV is tradeable only when Olive enables Trade. The app presents these paths as Bridge and Migration.
 
 ## Framework
 - [Framework](https://olivefinance.org/framework/): the asset-agnostic model.
@@ -37,11 +37,11 @@ Current model: CLV → OCLV and LUX → OLUX are 1:1 asset bridges. OCLV and OLU
 - [RWA tokenization and portfolio oversight, explained](https://olivefinance.org/blog/rwa-tokenization-portfolio/): Tokenized real-world assets come with product-specific terms. Here is what access means, how oversight works, and why access is not ownership.
 - [Quantitative investing in DeFi: data, models and risk](https://olivefinance.org/blog/quantitative-investing-defi/): Quantitative investing uses data and models to evaluate opportunities. Here is what it means in DeFi, what the Olive product describes, and where limits are.
 - [Olive successor to Clover: what it means for holders](https://olivefinance.org/blog/olive-successor-clover/): Olive is the successor to Clover and Lucent, adopted by a new team. Here is what that word means, what changes, and what stays the same for holders.
-- [LUX migration status: LUX is now supported by Olive](https://olivefinance.org/blog/lux-to-olv-migration/): LUX has been added to Olive. LUX bridges 1:1 to OLUX, and OLUX can be swapped to OLV at the rate shown in the app. Here is the current LUX migration status.
+- [LUX migration status: LUX is now supported by Olive](https://olivefinance.org/blog/lux-to-olv-migration/): LUX bridges 5:1 to OLUX, and OLUX converts to OLV at 5 OLUX = 1 OLV before any applicable fee. Here is the current LUX migration status and path.
 - [Lucent Network status: LUX, the swap and what now](https://olivefinance.org/blog/lucent-network-status/): Lucent Network is the 2025 direction for CLV, with LUX on Solana and a swap window ending 17 July 2027. Here is where holders stand and what comes next.
 - [Lucent Network mainnet: what launched in 2025](https://olivefinance.org/blog/lucent-mainnet/): Lucent launched its mainnet in July 2025 on the Solana Virtual Machine, with LUX as its token. Here is what launched and what it meant for CLV holders.
 
 ## Notes
 - Olive is in development. Nothing on this site is financial advice or a promise of returns.
 - Integration-specific assembly, custody and representation terms live in the integration case study.
-- CLV is accepted on Ethereum and BNB Smart Chain. Swap terms and limits are shown inside the app after sign-in.
+- CLV is accepted on Ethereum and BNB Smart Chain. Migration terms and limits are shown inside the app after sign-in.

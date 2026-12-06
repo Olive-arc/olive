@@ -202,7 +202,7 @@ def render_index(articles: list[lib.Article], defs: str, header: str, footer: st
     def order(cluster: str) -> int:
         return CLUSTER_ORDER.index(cluster) if cluster in CLUSTER_ORDER else 99
 
-    labels = {"migration": "Bridge & swap"}
+    labels = {"migration": "Bridge & migration"}
 
     sections = []
     for cluster in sorted(groups, key=order):
@@ -276,7 +276,7 @@ def render_index(articles: list[lib.Article], defs: str, header: str, footer: st
     <header class="blog-index__head">
       <p class="mono blog-kicker">Olive / Blog</p>
       <h1>Guides and explainers</h1>
-      <p class="blog-index__lede">How the Olive platform works, how the CLV and LUX bridges and their swaps to OLV work, and what connected DeFi and agentic trading mean.</p>
+      <p class="blog-index__lede">How the Olive platform works, how the CLV and LUX bridges and their migrations to OLV work, and what connected DeFi and agentic trading mean.</p>
     </header>
 {chr(10).join(sections) if sections else '    <p class="blog-index__lede">No articles yet.</p>'}
   </div>
@@ -329,7 +329,7 @@ def write_llms(articles: list[lib.Article]) -> None:
         "",
         lib.DISAMBIGUATION,
         "",
-        "Current model: CLV → OCLV and LUX → OLUX are 1:1 asset bridges. OCLV and OLUX are not tradeable and are not listed on Trade. OCLV → OLV and OLUX → OLV are fixed 1:1 swaps. OLV is tradeable only when Olive enables Trade. The app presents these paths as Bridge and Swap.",
+        "Current model: CLV → OCLV is a 1:1 asset bridge; LUX → OLUX is 5:1. OLV and OCLV are BEP-20 contracts on BNB Smart Chain. OCLV and OLUX are not tradeable and are not listed on Trade. OCLV → OLV and OLUX → OLV are fixed 5:1 conversions before any applicable fee. OLV is tradeable only when Olive enables Trade. The app presents these paths as Bridge and Migration.",
         "",
         "## Framework",
         f"- [Framework]({lib.SITE_URL}/framework/): the asset-agnostic model.",
@@ -359,7 +359,7 @@ def write_llms(articles: list[lib.Article]) -> None:
         "## Notes",
         "- Olive is in development. Nothing on this site is financial advice or a promise of returns.",
         "- Integration-specific assembly, custody and representation terms live in the integration case study.",
-        "- CLV is accepted on Ethereum and BNB Smart Chain. Swap terms and limits are shown inside the app after sign-in.",
+        "- CLV is accepted on Ethereum and BNB Smart Chain. Migration terms and limits are shown inside the app after sign-in.",
         "",
     ]
     (lib.ROOT / "llms.txt").write_text("\n".join(lines), encoding="utf-8")

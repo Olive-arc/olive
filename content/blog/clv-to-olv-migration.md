@@ -1,11 +1,11 @@
 ---
 slug: clv-to-olv-migration
-title: "CLV to OCLV bridge and OLV swap: what holders need"
-description: "Olive bridges CLV into OCLV at 1:1. CLV is accepted on Ethereum and BNB Smart Chain. Here is how the bridge and the approved OCLV to OLV swap work."
+title: "CLV to OCLV bridge and OLV migration: what holders need"
+description: "Olive bridges CLV to OCLV at 1:1 on Ethereum and BNB Smart Chain. OLV and OCLV are BEP-20 contracts on BSC; OCLV migrates to OLV at 5:1 before fees."
 cluster: migration
 type: guide
 target_query: "clv to oclv bridge"
-answer: "Olive bridges CLV into OCLV at 1:1. CLV is the first adopted asset, and OCLV is its representation. OLV is the separate native token. OCLV is not tradeable and is not listed on Trade; it can only be swapped to OLV through the approved swap. Current swap terms are shown in the app before confirmation."
+answer: "Olive bridges CLV into OCLV at 1:1. CLV is the first adopted asset, and OCLV is its representation. OLV is the separate native token. OCLV is not tradeable and is not listed on Trade; it can only be migrated to OLV through the approved migration. Current migration terms are shown in the app before confirmation."
 published: "2026-11-19"
 updated: "2026-11-24"
 internal_links: ["/blog/clv-migration-eligibility/", "/blog/clv-migration-official-links/", "/blog/clv-migration-guide/", "/blog/clv-lux-olv-glossary/"]
@@ -79,11 +79,11 @@ Keep a separate record for each one, and check the network in the app before you
 
 ## After OCLV
 
-OCLV is not listed on Trade. It can only be swapped to OLV through the approved OCLV → OLV swap. The swap is fixed at 1:1. Current swap terms are shown in the app before confirmation.
+OCLV is not listed on Trade. It can only be migrated to OLV through the approved OCLV → OLV migration. The migration is fixed at 5 OCLV = 1 OLV before any applicable fee. Current migration terms are shown in the app before confirmation.
 
 ## Accepted networks
 
-CLV is accepted on Ethereum and BNB Smart Chain.
+CLV is accepted on Ethereum and BNB Smart Chain. OLV and OCLV are BEP-20 contracts on BNB Smart Chain.
 
 Terms can change. A rate you saw last week is not a promise about this week.
 

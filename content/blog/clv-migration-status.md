@@ -1,11 +1,11 @@
 ---
 slug: clv-migration-status
-title: "CLV bridge status: OCLV and the OLV swap explained"
-description: "Olive bridges CLV into OCLV at 1:1, then offers an OCLV to OLV swap. Here is the current status and what holders should verify before acting."
+title: "CLV bridge status: OCLV and the OLV migration explained"
+description: "Olive bridges CLV into OCLV at 1:1, then offers an OCLV to OLV migration. Here is the current status and what holders should verify before acting."
 cluster: migration
 type: task
 target_query: "clv bridge status"
-answer: "Olive bridges CLV into OCLV at 1:1 on Ethereum and BNB Smart Chain. OCLV is not tradeable and is not listed on Trade. It can be swapped to OLV through the approved swap at a fixed 1:1 rate. OLV is tradeable only when Olive enables Trade. Current swap terms are shown in the app."
+answer: "Olive bridges CLV into OCLV at 1:1 on Ethereum and BNB Smart Chain. OLV and OCLV are BEP-20 contracts on BNB Smart Chain. OCLV is not tradeable and is not listed on Trade. It can be migrated to OLV through the approved migration at 5 OCLV = 1 OLV before any applicable fee. OLV is tradeable only when Olive enables Trade. Current migration terms are shown in the app."
 published: "2026-11-19"
 updated: "2026-11-24"
 internal_links: ["/blog/clv-to-olv-migration/", "/blog/clv-migration-guide/", "/blog/clv-migration-official-links/"]
@@ -15,17 +15,17 @@ disclaimer: financial
 
 Status checked 23 November 2026.
 
-This CLV bridge status page explains the CLV to OCLV bridge and the OCLV to OLV swap.
+This CLV bridge status page explains the CLV to OCLV bridge and the OCLV to OLV migration.
 
-This page tracks the current Olive bridge and swap direction. The app is the authority on live availability and terms.
+This page tracks the current Olive bridge and migration direction. The app is the authority on live availability and terms.
 
-CLV → OCLV is a 1:1 bridge. OCLV → OLV is a 1:1 swap. OLV is the native platform token, and OCLV is not listed on Trade.
+CLV → OCLV is a 1:1 bridge. OCLV → OLV is a 5:1 migration before any applicable fee. OLV is the native platform token, and OCLV is not listed on Trade.
 
 ## Current target
 
 The bridge target is **OCLV**, Olive's representation of CLV.
 
-OLV is Olive's native platform token. It is the output of the OCLV → OLV swap, not the bridge destination.
+OLV is Olive's native platform token. It is the output of the OCLV → OLV migration, not the bridge destination.
 
 ## Assets with a public path
 
@@ -58,7 +58,7 @@ OLV is Olive's native platform token. It is the output of the OCLV → OLV swap,
 
 ### Is OCLV tradeable?
 
-No. OCLV is not listed on Trade. It can only be swapped to OLV through the approved swap.
+No. OCLV is not listed on Trade. It can only be migrated to OLV through the approved migration at 5 OCLV = 1 OLV before any applicable fee.
 
 ### Does Olive support LUX?
 
@@ -66,8 +66,8 @@ Yes. LUX has been added and uses its own bridge path. Read the [LUX bridge and m
 
 ### What should I check before I send?
 
-Check the asset, the current swap terms and the official links page. If anything differs from the app, stop.
+Check the asset, the current migration terms and the official links page. If anything differs from the app, stop.
 
 ### Where are the current terms?
 
-In the app. The app shows the current swap terms before confirmation.
+In the app. The app shows the current migration terms before confirmation.

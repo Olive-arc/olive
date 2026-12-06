@@ -31,7 +31,7 @@ This CLV migration guide covers the current path. The migration target is OCLV. 
 | --- | --- | --- | --- |
 | CLV | Ethereum | ERC20 | Adopt into Olive as OCLV |
 | CLV | BNB Smart Chain | BEP20 | Adopt into Olive as OCLV |
-| LUX | Solana | SPL | Bridge to OLUX at 1:1, then swap to OLV |
+| LUX | Solana | SPL | Bridge to OLUX at 5:1, then migrate to OLV at 5:1 before fees |
 
 If your asset is not in the table, check the app before you act.
 

@@ -33,11 +33,13 @@ The CLV LUX OLV OCLV set is four different names with four different roles. This
 
 **OLV.** Olive's native platform token. OLV is separate from adopted assets and their representations.
 
-**OCLV.** Olive's representation of CLV within the Olive ecosystem. OCLV is not OLV and is not cross-chain in the initial implementation.
+**OCLV.** Olive's representation of CLV within the Olive ecosystem, issued as a BEP-20 contract on BNB Smart Chain. OCLV is not OLV and is not cross-chain in the initial implementation.
 
 ## The actions
 
 **Swap.** The 2025 move from CLV to LUX, at a 1:1 ratio, with a published window ending 17 July 2027.
+
+**Migration.** The OCLV → OLV conversion at 5 OCLV = 1 OLV before any applicable fee.
 
 **Migration.** The legacy term used for the move from CLV into OCLV. The app shows the current terms.
 
