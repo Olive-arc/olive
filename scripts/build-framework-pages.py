@@ -325,6 +325,9 @@ contracts_body = '''
 </ul></section>
 <section class="docs-section"><h2>Deployment transactions</h2>
 <p>Safe deployment: <a href="https://bscscan.com/tx/0xe2176885765ef895d47125db7d033141df0273ea5ef34c6484c7c98030248782" target="_blank" rel="noopener noreferrer">0xe217…8782</a><br>Safe batch (roles and funding): <a href="https://bscscan.com/tx/0xbd80d4cb9069040fa01052ada2069244daa1872f0ea262d8d3e700db708fa298" target="_blank" rel="noopener noreferrer">0xbd80…a298</a></p></section>
+<section class="docs-section"><h2>PancakeSwap</h2>
+<p>OLV/BNB V2 pool. Initial liquidity: 100,000,000 OLV + 0.0216 BNB. LP tokens are held in the Treasury Safe.</p>
+<p>Pair: <span class="contract-address">0x46B18230B25C51b43c58eAdF7AC3B878ae51477B</span> · <a href="https://bscscan.com/address/0x46B18230B25C51b43c58eAdF7AC3B878ae51477B" target="_blank" rel="noopener noreferrer">BscScan</a> · <a href="https://pancakeswap.finance/swap?outputCurrency=0x61515B97EA142e6BDf4938407149516421527577" target="_blank" rel="noopener noreferrer">Trade OLV on PancakeSwap</a></p></section>
 <section class="docs-section"><h2>Read next</h2>
 <p><a href="../token/">Token roles</a> · <a href="../adoption/clv/">CLV integration case</a> · <a href="../oclv/">OCLV representation</a> · <a href="../security/">Security and custody</a></p></section>
 '''
