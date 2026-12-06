@@ -339,6 +339,7 @@ def write_llms(articles: list[lib.Article]) -> None:
         f"- [LUX bridge and migration]({lib.SITE_URL}/blog/lux-to-olv-migration/): LUX is now supported.",
         f"- [Security and custody]({lib.SITE_URL}/security/): controls and risks.",
         f"- [Interoperability]({lib.SITE_URL}/interoperability/): current scope and later direction.",
+        f"- [Contracts]({lib.SITE_URL}/contracts/): deployed BNB Smart Chain addresses.",
         f"- [Docs]({lib.SITE_URL}/docs/): framework reference.",
         f"- [Architecture]({lib.SITE_URL}/docs/architecture/): reference stack and execution path.",
         f"- [Team]({lib.SITE_URL}/team/): operators, advisors and investors.",

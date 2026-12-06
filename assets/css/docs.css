@@ -383,3 +383,10 @@
     text-transform: uppercase;
   }
 }
+
+.contract-address {
+  font-family: var(--mono);
+  font-size: 11px;
+  line-height: 1.5;
+  word-break: break-all;
+}

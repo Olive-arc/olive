@@ -291,6 +291,45 @@ framework_body = '''
 <p><a href="../adoption/">Adoption</a> · <a href="../docs/architecture/">Architecture</a> · <a href="../security/">Security and custody</a> · <a href="../interoperability/">Interoperability</a> · <a href="../adoption/clv/">Integration case study</a></p></section>
 '''
 
+contracts_body = '''
+<section class="docs-section"><h2>BNB Smart Chain</h2>
+<p>All live Olive contracts are on BNB Smart Chain mainnet, chain ID 56. OLV and OCLV are BEP-20 tokens. The source code for each contract is verified on BscScan.</p>
+<div class="docs-callout">Always confirm a contract address on this page before interacting. Addresses from direct messages or other sites are not authoritative.</div></section>
+<section class="docs-section"><h2>Tokens</h2>
+<ul class="docs-list">
+<li><strong>OLV</strong> — Olive's native platform token. Fixed supply of 1,000,000,000; no mint or pause. <span class="contract-address">0x61515B97EA142e6BDf4938407149516421527577</span> · <a href="https://bscscan.com/token/0x61515B97EA142e6BDf4938407149516421527577" target="_blank" rel="noopener noreferrer">BscScan</a></li>
+<li><strong>OCLV</strong> — Olive's representation of CLV. Minted by the CLV escrow, burned by migration. <span class="contract-address">0x318d710408284418E3C1D7C600AF4baeBd1D3a85</span> · <a href="https://bscscan.com/token/0x318d710408284418E3C1D7C600AF4baeBd1D3a85" target="_blank" rel="noopener noreferrer">BscScan</a></li>
+</ul></section>
+<section class="docs-section"><h2>Escrow and migration</h2>
+<ul class="docs-list">
+<li><strong>CLV escrow</strong> — Holds BSC CLV and mints OCLV 1:1. <span class="contract-address">0xadb866BbEAf5bac0cfC6483531B70741Dacda38F</span> · <a href="https://bscscan.com/address/0xadb866BbEAf5bac0cfC6483531B70741Dacda38F" target="_blank" rel="noopener noreferrer">BscScan</a></li>
+<li><strong>OliveMigration</strong> — OCLV → OLV at 5:1 from the 400M migration bucket. <span class="contract-address">0x3Dd553dE25Fc949e72bAAcc34204965F5C8c1809</span> · <a href="https://bscscan.com/address/0x3Dd553dE25Fc949e72bAAcc34204965F5C8c1809" target="_blank" rel="noopener noreferrer">BscScan</a></li>
+</ul></section>
+<section class="docs-section"><h2>Distribution</h2>
+<ul class="docs-list">
+<li><strong>Rewards</strong> — 100M OLV, five-year annual halving, 30-day start, admin release. <span class="contract-address">0x7dADd8b72E3a24C70b3F8Ccf4292818EB7E0097f</span> · <a href="https://bscscan.com/address/0x7dADd8b72E3a24C70b3F8Ccf4292818EB7E0097f" target="_blank" rel="noopener noreferrer">BscScan</a></li>
+<li><strong>Foundation vesting</strong> — 150M OLV, 90-day start, 6-month cliff, 36-month linear. <span class="contract-address">0x31EabCE7FdeE6CD2BaD091D739a9D5c3AF489beC</span> · <a href="https://bscscan.com/address/0x31EabCE7FdeE6CD2BaD091D739a9D5c3AF489beC" target="_blank" rel="noopener noreferrer">BscScan</a></li>
+<li><strong>Team vesting</strong> — 100M OLV, 90-day start, 12-month cliff, 36-month linear. <span class="contract-address">0xCd1E70077fc98D6BbCFedAa4f747824E77fa6d8E</span> · <a href="https://bscscan.com/address/0xCd1E70077fc98D6BbCFedAa4f747824E77fa6d8E" target="_blank" rel="noopener noreferrer">BscScan</a></li>
+<li><strong>Investors vesting</strong> — 100M OLV, 90-day start, 5% launch unlock, 6-month cliff, 18-month linear. <span class="contract-address">0xEab11b5480D944722DfD1518c1f44B16E4b19E5a</span> · <a href="https://bscscan.com/address/0xEab11b5480D944722DfD1518c1f44B16E4b19E5a" target="_blank" rel="noopener noreferrer">BscScan</a></li>
+<li><strong>Community 6-month</strong> — 25M OLV, 90-day start, 6-month linear. <span class="contract-address">0x50DD63EAec8cE5Bd51a0c76ECd31A387C8704451</span> · <a href="https://bscscan.com/address/0x50DD63EAec8cE5Bd51a0c76ECd31A387C8704451" target="_blank" rel="noopener noreferrer">BscScan</a></li>
+<li><strong>Community 12-month</strong> — 25M OLV, 90-day start, 12-month linear. <span class="contract-address">0xB6c6eF30d097D689078FDe74B925ff49F881E8E1</span> · <a href="https://bscscan.com/address/0xB6c6eF30d097D689078FDe74B925ff49F881E8E1" target="_blank" rel="noopener noreferrer">BscScan</a></li>
+</ul></section>
+<section class="docs-section"><h2>Treasury</h2>
+<p><strong>Olive Treasury Safe</strong> — treasury and admin for the deployed contracts. <span class="contract-address">0xf7D8F2e5e38eD783927B4f3B5Eb668349E800650</span> · <a href="https://bscscan.com/address/0xf7D8F2e5e38eD783927B4f3B5Eb668349E800650" target="_blank" rel="noopener noreferrer">BscScan</a></p></section>
+<section class="docs-section"><h2>Ratios</h2>
+<ul class="docs-list">
+<li><strong>1 CLV = 1 OCLV</strong> — CLV bridge.</li>
+<li><strong>5 OCLV = 1 OLV</strong> — migration; the app shows the current fee before confirmation.</li>
+<li><strong>5 LUX = 1 OLUX</strong> — LUX bridge.</li>
+<li><strong>5 OLUX = 1 OLV</strong> — in the Olive app.</li>
+</ul></section>
+<section class="docs-section"><h2>Deployment transactions</h2>
+<p>Safe deployment: <a href="https://bscscan.com/tx/0xe2176885765ef895d47125db7d033141df0273ea5ef34c6484c7c98030248782" target="_blank" rel="noopener noreferrer">0xe217…8782</a><br>Safe batch (roles and funding): <a href="https://bscscan.com/tx/0xbd80d4cb9069040fa01052ada2069244daa1872f0ea262d8d3e700db708fa298" target="_blank" rel="noopener noreferrer">0xbd80…a298</a></p></section>
+<section class="docs-section"><h2>Read next</h2>
+<p><a href="../token/">Token roles</a> · <a href="../adoption/clv/">CLV integration case</a> · <a href="../oclv/">OCLV representation</a> · <a href="../security/">Security and custody</a></p></section>
+'''
+
+page("contracts", "Olive contracts: BNB Smart Chain addresses", "Verified OLV, OCLV, escrow, migration, vesting and treasury contract addresses on BNB Smart Chain mainnet.", "Contracts", "The deployed addresses, in one place.", contracts_body, "../", "CONTRACTS")
 page("token", "OLV and asset roles", "OLV is Olive's native token. External assets are adopted under integration terms and represented separately. Here is how the roles separate.", "Token framework", "One native token. Separate assets. Separate representations.", token_body, "../", "TOKEN")
 page("adoption", "Adoption: how external assets enter Olive", "Olive's framework for adopting an external asset, verifying the underlying transfer, representing it and integrating it into the ecosystem.", "Adoption framework", "A structured path from an external asset to a managed representation.", adoption_body, "../", "ADOPTION")
 page("adoption/clv", "CLV adoption: the first framework asset", "CLV is the first adopted asset in the Olive Framework, supported on Ethereum and BNB Smart Chain. OLV and OCLV contracts are BEP-20 on BNB Smart Chain.", "CLV / First adopted asset", "The first case for the framework, with two networks and one designated route.", clv_body, "../../", "ADOPTION / CLV")

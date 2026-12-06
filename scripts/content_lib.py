@@ -33,6 +33,7 @@ STATIC_PAGES = [
     "oclv/",
     "security/",
     "interoperability/",
+    "contracts/",
     "docs/",
     "docs/adoption-faq/",
     "docs/architecture/",

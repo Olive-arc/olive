@@ -18,6 +18,7 @@ Current model: CLV → OCLV is a 1:1 asset bridge; LUX → OLUX is 5:1. OLV and 
 - [LUX bridge and migration](https://olivefinance.org/blog/lux-to-olv-migration/): LUX is now supported.
 - [Security and custody](https://olivefinance.org/security/): controls and risks.
 - [Interoperability](https://olivefinance.org/interoperability/): current scope and later direction.
+- [Contracts](https://olivefinance.org/contracts/): deployed BNB Smart Chain addresses.
 - [Docs](https://olivefinance.org/docs/): framework reference.
 - [Architecture](https://olivefinance.org/docs/architecture/): reference stack and execution path.
 - [Team](https://olivefinance.org/team/): operators, advisors and investors.
